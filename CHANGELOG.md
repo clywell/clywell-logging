@@ -7,11 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.1.2] - 2026-06-02
+
+### Changed
+
+#### `Clywell.Core.Logging`
+
+- Bumped `Serilog.Sinks.Seq` from 9.0.0 to 9.1.0
+- Bumped `Microsoft.Extensions.Logging.Abstractions` from 10.0.6 to 10.0.8
+- Bumped `Microsoft.Extensions.Configuration.Abstractions` from 10.0.6 to 10.0.8
+- Bumped `Microsoft.Extensions.DependencyInjection.Abstractions` from 10.0.6 to 10.0.8
+- Bumped `Microsoft.AspNetCore.Http.Abstractions` from 2.3.9 to 2.3.10
+- Bumped `Microsoft.NET.Test.Sdk` from 18.4.0 to 18.6.0 (test-only)
+- Bumped `coverlet.collector` from 10.0.0 to 10.0.1 (test-only)
+
+---
+
 ## [1.1.1] - 2026-04-18
 
 ### Changed
 
 #### `Clywell.Core.Logging`
+
 - Bumped `Serilog.Sinks.ApplicationInsights` from 5.0.0 to 5.0.1
 - Bumped `Microsoft.Extensions.Logging.Abstractions` from 10.0.3 to 10.0.6
 - Bumped `Microsoft.Extensions.Configuration.Abstractions` from 10.0.3 to 10.0.6
@@ -25,6 +42,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.1.0] - 2026-03-08
 
 ### Fixed
+
 - `AddLogging` now uses `builder.Host.UseSerilog()` instead of `builder.Logging.AddSerilog()` to correctly register `DiagnosticContext` in the DI container, enabling `UseRequestLogging()` (`UseSerilogRequestLogging`) to work without a startup exception.
 
 ---
@@ -32,6 +50,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2026-02-25
 
 ### Added
+
 - Initial release of Clywell.Core.Logging
 - Serilog integration with fluent configuration API
 - Correlation ID enricher for distributed tracing
@@ -53,18 +72,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - MIT License
 
 ### Changed
+
 - N/A
 
 ### Deprecated
+
 - N/A
 
 ### Removed
+
 - N/A
 
 ### Fixed
+
 - N/A
 
 ### Security
+
 - Sensitive data redaction prevents logging of:
   - Credit card numbers
   - Social Security Numbers
@@ -74,6 +98,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-[Unreleased]: https://github.com/clywell/clywell-logging/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/clywell/clywell-logging/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/clywell/clywell-logging/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/clywell/clywell-logging/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/clywell/clywell-logging/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/clywell/clywell-logging/releases/tag/v1.0.0
